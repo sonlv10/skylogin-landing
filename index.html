@@ -3,24 +3,42 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Skylogin — Quản lý nhiều hồ sơ trình duyệt tách biệt trên Windows</title>
-    <meta
-      name="description"
-      content="Skylogin giúp bạn tạo và quản lý nhiều hồ sơ trình duyệt độc lập trên Windows: cookie, proxy và vân tay trình duyệt riêng cho từng profile. Tải miễn phí bản mới nhất cho Windows 10/11."
-    />
-    <meta name="theme-color" content="#05080f" />
+    <title>Skylogin — Trình duyệt antidetect native, đồng bộ đa profile & tự động hoá cho Windows</title>
+    <meta name="description" content="Skylogin là trình duyệt antidetect native cho Windows: quản lý nhiều profile tách biệt, fingerprint sâu theo thiết bị thật, proxy nâng cao, đồng bộ thao tác realtime và tự động hoá không code. Tải miễn phí cho Windows." />
+    <meta name="theme-color" content="#f6f9ff" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Skylogin — Mỗi tài khoản một danh tính riêng" />
-    <meta
-      property="og:description"
-      content="Quản lý nhiều hồ sơ trình duyệt tách biệt với proxy riêng, vân tay trình duyệt tuỳ biến, tự động hoá và kiểm tra vân tay. Dành cho Windows 10/11."
-    />
+    <meta property="og:description" content="Nhiều tài khoản, mỗi tài khoản một danh tính thật: Skylogin Browser native, fingerprint thiết bị thật, proxy nâng cao, đồng bộ thao tác realtime và 56 hành động tự động hoá." />
     <meta property="og:image" content="assets/app-icon.png" />
     <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="canonical" href="https://sonlv10.github.io/skylogin-landing/" />
+    <meta property="og:url" content="https://sonlv10.github.io/skylogin-landing/" />
+    <meta property="og:site_name" content="Skylogin" />
+    <meta property="og:image" content="https://sonlv10.github.io/skylogin-landing/assets/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Skylogin — trình duyệt antidetect native cho Windows" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Skylogin — Antidetect browser native cho Windows" />
+    <meta name="twitter:description" content="Quản lý nhiều profile tách biệt, fingerprint thiết bị thật, proxy nâng cao, đồng bộ thao tác realtime và tự động hoá không code." />
+    <meta name="twitter:image" content="https://sonlv10.github.io/skylogin-landing/assets/og-image.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Skylogin",
+        "description": "Trình duyệt antidetect native cho Windows: quản lý nhiều profile tách biệt, fingerprint thiết bị thật, proxy nâng cao, đồng bộ thao tác realtime và tự động hoá không code.",
+        "operatingSystem": "Windows 10, Windows 11",
+        "applicationCategory": "UtilitiesApplication",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "VND" },
+        "url": "https://sonlv10.github.io/skylogin-landing/",
+        "downloadUrl": "https://github.com/sonlv10/skylogin-releases/releases/download/v0.1.7/Skylogin_0.1.7_x64-setup.exe"
+      }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
@@ -88,10 +106,6 @@
         <path d="M18 6 6 18" />
         <path d="m6 6 12 12" />
       </symbol>
-      <symbol id="i-github" viewBox="0 0 24 24">
-        <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
-        <path d="M9 18c-4.51 2-5-2-7-2" />
-      </symbol>
       <symbol id="i-windows" viewBox="0 0 24 24">
         <path d="M3 5.4 10.4 4.4v7.1H3V5.4Zm8.4-1.2L21 3v8.5h-9.6V4.2ZM3 12.5h7.4v7L3 18.6v-6.1Zm8.4 0H21V21l-9.6-1.3v-7.2Z" />
       </symbol>
@@ -125,6 +139,10 @@
         <path d="M10 14 21 3" />
         <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
       </symbol>
+      <symbol id="i-sync" viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-9 9 9 9 0 0 1-6.74-2.74L3 16" /><path d="M3 21v-5h5" /><path d="M3 12a9 9 0 0 1 9-9 9 9 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /></symbol>
+      <symbol id="i-tag" viewBox="0 0 24 24"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z" /><circle cx="7.5" cy="7.5" r=".9" /></symbol>
+      <symbol id="i-device" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2.5" /><path d="M12 18h.01" /></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6" /><path d="m16 6 6 6-6 6" /><path d="m14 4-4 16" /></symbol>
     </svg>
 
     <a class="skip-link" href="#main">Bỏ qua đến nội dung chính</a>
@@ -137,15 +155,16 @@
         </a>
         <nav class="desktop-nav" aria-label="Điều hướng chính">
           <a href="#features">Tính năng</a>
-          <a href="#showcase">Giao diện</a>
-          <a href="#how-it-works">Cách hoạt động</a>
+          <a href="#showcase">Khám phá</a>
+          <a href="#use-cases">Dành cho ai</a>
+          <a href="#free">Miễn phí</a>
           <a href="#download">Tải về</a>
-          <a href="#faq">Câu hỏi</a>
+          <a href="#faq">FAQ</a>
         </nav>
         <div class="header-actions">
           <a
             class="btn btn-primary btn-sm header-download"
-            href="https://github.com/sonlv10/skylogin-releases/releases/download/v0.1.2/Skylogin_0.1.2_x64-setup.exe"
+            href="https://github.com/sonlv10/skylogin-releases/releases/download/v0.1.7/Skylogin_0.1.7_x64-setup.exe"
           >
             <svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>
             Tải về
@@ -165,13 +184,14 @@
       </div>
       <nav class="mobile-nav" id="mobile-nav" aria-label="Điều hướng di động" hidden>
         <a href="#features">Tính năng</a>
-        <a href="#showcase">Giao diện</a>
-        <a href="#how-it-works">Cách hoạt động</a>
+        <a href="#showcase">Khám phá</a>
+        <a href="#use-cases">Dành cho ai</a>
+        <a href="#free">Miễn phí</a>
         <a href="#download">Tải về</a>
         <a href="#faq">Câu hỏi thường gặp</a>
         <a
           class="btn btn-primary mobile-download"
-          href="https://github.com/sonlv10/skylogin-releases/releases/download/v0.1.2/Skylogin_0.1.2_x64-setup.exe"
+          href="https://github.com/sonlv10/skylogin-releases/releases/download/v0.1.7/Skylogin_0.1.7_x64-setup.exe"
         >
           <svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>
           Tải Skylogin cho Windows
@@ -186,23 +206,23 @@
           <div class="hero-copy" data-reveal>
             <span class="pill">
               <span class="pulse-dot" aria-hidden="true"></span>
-              v0.1.2 cho Windows 10/11
+              Trình duyệt antidetect native cho Windows
               <span class="pill-sep" aria-hidden="true"></span>
-              Mới phát hành
+              Đồng bộ đa profile realtime
             </span>
             <h1 id="hero-title">
               Nhiều tài khoản.
               <span class="gradient-text">Mỗi tài khoản một danh tính riêng.</span>
             </h1>
             <p class="hero-lead">
-              Skylogin tạo và quản lý nhiều hồ sơ trình duyệt tách biệt trên Windows — mỗi hồ sơ
-              có cookie, proxy và vân tay trình duyệt riêng. Vận hành nhiều tài khoản song song
-              mà không để chúng liên kết với nhau.
+              Tạo nhiều hồ sơ trình duyệt tách biệt trên Windows thật như một chiếc máy riêng: fingerprint theo
+              thiết bị thật, proxy nâng cao, tự động hoá 56 hành động và <strong>đồng bộ thao tác realtime</strong>
+              ngay trong nhân Skylogin Browser.
             </p>
             <div class="hero-cta">
               <a
                 class="btn btn-primary btn-lg"
-                href="https://github.com/sonlv10/skylogin-releases/releases/download/v0.1.2/Skylogin_0.1.2_x64-setup.exe"
+                href="https://github.com/sonlv10/skylogin-releases/releases/download/v0.1.7/Skylogin_0.1.7_x64-setup.exe"
               >
                 <svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>
                 Tải Skylogin cho Windows
@@ -219,11 +239,15 @@
               </li>
               <li>
                 <svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>
-                Tự động cập nhật
+                Skylogin Browser native
               </li>
               <li>
                 <svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>
-                Trình duyệt riêng tích hợp
+                Đồng bộ đa profile realtime
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>
+                Miễn phí sử dụng
               </li>
             </ul>
           </div>
@@ -253,10 +277,10 @@
                       <span class="app-nav-count">24</span>
                     </div>
                     <div class="app-nav-item"><span class="app-nav-dot"></span>Proxies</div>
+                    <div class="app-nav-item"><span class="app-nav-dot"></span>Đồng bộ thao tác</div>
                     <div class="app-nav-item"><span class="app-nav-dot"></span>Tự động hoá</div>
                     <div class="app-nav-item"><span class="app-nav-dot"></span>Lịch trình</div>
                     <div class="app-nav-item"><span class="app-nav-dot"></span>Kiểm tra vân tay</div>
-                    <div class="app-nav-item"><span class="app-nav-dot"></span>Cài đặt</div>
                   </div>
                   <div class="app-sidebar-foot">
                     <span class="status-dot"></span>
@@ -336,13 +360,13 @@
               <span class="float-icon tone-ok">
                 <svg class="icon" aria-hidden="true"><use href="#i-shield" /></svg>
               </span>
-              <span><strong>Vân tay đạt 98%</strong><small>Kiểm tra trước khi mở</small></span>
+              <span><strong>Vân tay đạt 98%</strong><small>Preset thiết bị thật · kiểm tra trước khi mở</small></span>
             </div>
             <div class="float-card float-b">
               <span class="float-icon tone-info">
                 <svg class="icon" aria-hidden="true"><use href="#i-globe" /></svg>
               </span>
-              <span><strong>Proxy VN · 24ms</strong><small>HTTP · HTTPS · SOCKS5</small></span>
+              <span><strong>Proxy VN · Risk 12</strong><small>Đổi IP 1 chạm · SOCKS4/5 · HTTP</small></span>
             </div>
             <p class="visual-caption">Mô phỏng giao diện ứng dụng Skylogin</p>
           </div>
@@ -353,20 +377,20 @@
         <div class="container">
           <div class="stats-grid">
             <div class="stat-item" data-reveal>
-              <strong>19</strong>
-              <span>thông số vân tay có thể tuỳ chỉnh cho từng profile</span>
+              <strong>15+</strong>
+              <span>preset thiết bị thật: Dell, MacBook, Pixel, Galaxy, Xiaomi…</span>
             </div>
             <div class="stat-item" data-reveal style="--delay: 70ms">
-              <strong>3</strong>
-              <span>giao thức proxy: HTTP, HTTPS và SOCKS5</span>
+              <strong>56</strong>
+              <span>hành động tự động hoá không code, ghi thao tác và chạy theo lịch</span>
             </div>
             <div class="stat-item" data-reveal style="--delay: 140ms">
-              <strong>8+</strong>
-              <span>loại hành động trong một kịch bản tự động</span>
+              <strong>4</strong>
+              <span>giao thức proxy HTTP, HTTPS, SOCKS5 &amp; SOCKS4 với kiểm tra chất lượng IP</span>
             </div>
             <div class="stat-item" data-reveal style="--delay: 210ms">
-              <strong>1</strong>
-              <span>chạm để mở trình duyệt với đúng cấu hình profile</span>
+              <strong>Native</strong>
+              <span>đồng bộ chuột, bàn phím, cuộn và con trỏ ảo giữa nhiều cửa sổ</span>
             </div>
           </div>
         </div>
@@ -376,66 +400,60 @@
         <div class="container">
           <div class="section-head" data-reveal>
             <span class="eyebrow">Tính năng</span>
-            <h2 id="features-title">Mọi thứ cần thiết để vận hành nhiều tài khoản gọn gàng</h2>
+            <h2 id="features-title">Mọi thứ để vận hành nhiều tài khoản như một đội ngũ</h2>
             <p>
-              Từ quản lý hồ sơ, proxy đến tự động hoá — Skylogin gom toàn bộ công việc vào một
-              ứng dụng desktop duy nhất, giao diện tiếng Việt, chạy trực tiếp trên máy của bạn.
+              Từ tổ chức profile, fingerprint thiết bị thật, proxy nâng cao đến đồng bộ thao tác và tự động hoá —
+              tất cả trong một ứng dụng desktop tiếng Việt, chạy trực tiếp trên máy bạn.
             </p>
           </div>
           <div class="feature-grid">
             <article class="feature-card" data-reveal>
-              <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers" /></svg></span>
-              <h3>Hồ sơ tách biệt hoàn toàn</h3>
-              <p>
-                Mỗi profile có cookie, storage, cache và thư mục dữ liệu trình duyệt riêng. Tạo,
-                nhân bản, nhóm, ghi chú và tìm kiếm hàng chục hồ sơ dễ dàng.
-              </p>
-              <div class="chips"><span>Cookie</span><span>Storage</span><span>Cache</span></div>
+              <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-tag" /></svg></span>
+              <h3>Tổ chức profile thông minh</h3>
+              <p>Gắn nhiều nhãn màu, trạng thái tuỳ chỉnh, nhóm, ghi chú; thùng rác khôi phục; mẫu profile &amp; tạo nhanh; thao tác hàng loạt đổi trạng thái, nhãn, proxy và randomize vân tay.</p>
+              <div class="chips"><span>Tags</span><span>Trạng thái</span><span>Thùng rác</span><span>Mẫu</span></div>
             </article>
             <article class="feature-card" data-reveal style="--delay: 60ms">
-              <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-fingerprint" /></svg></span>
-              <h3>Vân tay trình duyệt tuỳ biến</h3>
-              <p>
-                Điều chỉnh OS, User-Agent, ngôn ngữ, múi giờ, màn hình, CPU/RAM, WebGL và hơn thế
-                nữa. Nhiễu canvas, audio, WebGL nhất quán theo seed.
-              </p>
-              <div class="chips"><span>Canvas</span><span>WebGL</span><span>WebRTC</span><span>Seed</span></div>
+              <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-device" /></svg></span>
+              <h3>Fingerprint sâu theo thiết bị thật</h3>
+              <p>Preset Windows, macOS, Linux và Android: fonts, speech voices, camera/mic, WebGPU, Client Hints, WebRTC, Canvas/Audio. Tự đồng bộ version Chrome khi browser cập nhật.</p>
+              <div class="chips"><span>Fonts</span><span>Voices</span><span>WebGPU</span><span>Android</span><span>Auto version</span></div>
             </article>
             <article class="feature-card" data-reveal style="--delay: 120ms">
               <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-globe" /></svg></span>
-              <h3>Quản lý proxy linh hoạt</h3>
-              <p>
-                Hỗ trợ HTTP, HTTPS, SOCKS5 có hoặc không cần đăng nhập. Gắn proxy riêng cho từng
-                profile và kiểm tra IP, quốc gia, nhà mạng, độ trễ chỉ với một cú nhấp.
-              </p>
-              <div class="chips"><span>HTTP</span><span>HTTPS</span><span>SOCKS5</span></div>
+              <h3>Proxy nâng cao &amp; chất lượng IP</h3>
+              <p>HTTP/HTTPS/SOCKS5/SOCKS4, gán hàng loạt hoặc chia đều, đổi IP 1 chạm bằng rotate link, chấm điểm rủi ro &amp; spam (nguồn free hoặc API key), đếm traffic và cảnh báo trước khi mở.</p>
+              <div class="chips"><span>SOCKS4</span><span>Rotate IP</span><span>Risk score</span><span>Traffic</span></div>
             </article>
             <article class="feature-card" data-reveal style="--delay: 60ms">
               <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-browser" /></svg></span>
-              <h3>Skylogin Browser riêng</h3>
-              <p>
-                Tải và cài trình duyệt chuyên dụng ngay trong ứng dụng, không phụ thuộc Chrome cài
-                sẵn. Bạn vẫn có thể trỏ tới Chrome hoặc Edge nếu muốn.
-              </p>
-              <div class="chips"><span>Tải một chạm</span><span>Tự cập nhật</span></div>
+              <h3>Skylogin Browser native</h3>
+              <p>Chromium tự build, không phụ thuộc Chrome cài sẵn; tự tải và cập nhật, ẩn dấu hiệu automation, hiện số thứ tự profile ngay trên icon taskbar.</p>
+              <div class="chips"><span>Tải 1 chạm</span><span>Tự cập nhật</span><span>Taskbar badge</span></div>
             </article>
             <article class="feature-card" data-reveal style="--delay: 120ms">
-              <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-workflow" /></svg></span>
-              <h3>Tự động hoá theo kịch bản</h3>
-              <p>
-                Dựng kịch bản nhiều bước: mở URL, nhập dữ liệu, nhấp chuột, chọn option, chờ phần
-                tử, cuộn trang… rồi lên lịch chạy tự động cho từng profile.
-              </p>
-              <div class="chips"><span>Kịch bản</span><span>Lịch chạy</span><span>Nhiều bước</span></div>
+              <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-sync" /></svg></span>
+              <h3>Đồng bộ thao tác realtime</h3>
+              <p>Synchronizer tích hợp trong nhân trình duyệt: mọi click, gõ phím, kéo, cuộn, address bar và con trỏ ảo lặp lại tức thời ở các profile đích; Console xếp cửa sổ, gửi text, đồng bộ URL.</p>
+              <div class="chips"><span>Mouse</span><span>Keyboard</span><span>Cursor ảo</span><span>Tile</span></div>
             </article>
             <article class="feature-card" data-reveal style="--delay: 180ms">
+              <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-workflow" /></svg></span>
+              <h3>Tự động hoá không code</h3>
+              <p>Trình dựng kịch bản kéo-thả 56 hành động, ghi thao tác &amp; chọn phần tử, biến, điều kiện/lặp, lịch chạy, chạy song song nhiều profile, webhook và kho kịch bản mẫu.</p>
+              <div class="chips"><span>56 actions</span><span>Scheduler</span><span>Webhook</span></div>
+            </article>
+            <article class="feature-card" data-reveal style="--delay: 120ms">
               <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-gauge" /></svg></span>
               <h3>Kiểm tra vân tay trước khi mở</h3>
-              <p>
-                Chạy kiểm tra theo nhóm tiêu chí và nhận kết quả Đạt / Cảnh báo / Lỗi rõ ràng. Phát
-                hiện điểm bất thường trước khi thao tác trên tài khoản.
-              </p>
-              <div class="chips"><span>Đạt</span><span>Cảnh báo</span><span>Lỗi</span></div>
+              <p>Audit nội bộ kiểm tra UA/Client Hints, WebRTC, WebGPU, fonts, voices, media devices và độ nhất quán với proxy; so sánh trang ngoài và trả kết quả Đạt / Cảnh báo / Lỗi.</p>
+              <div class="chips"><span>UA-CH</span><span>WebRTC</span><span>Audit</span></div>
+            </article>
+            <article class="feature-card" data-reveal style="--delay: 180ms">
+              <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield" /></svg></span>
+              <h3>Riêng tư trên máy &amp; tự cập nhật</h3>
+              <p>Dữ liệu profile, proxy và cấu hình lưu cục bộ trong SQLite trên máy bạn. Skylogin và Skylogin Browser tự kiểm tra, tải bản cập nhật khi có.</p>
+              <div class="chips"><span>Dữ liệu cục bộ</span><span>Tự cập nhật</span><span>Kho proxy</span></div>
             </article>
           </div>
         </div>
@@ -444,46 +462,88 @@
       <section class="section showcase" id="showcase" aria-labelledby="showcase-title">
         <div class="container">
           <div class="section-head" data-reveal>
-            <span class="eyebrow">Giao diện</span>
-            <h2 id="showcase-title">Thiết kế cho công việc hằng ngày</h2>
-            <p>
-              Bố cục rõ ràng, thao tác nhanh, mọi thông tin quan trọng của từng profile luôn nằm
-              trong tầm mắt.
-            </p>
+            <span class="eyebrow">Tính năng nổi bật</span>
+            <h2 id="showcase-title">Thiết kế cho nhịp làm việc thật hằng ngày</h2>
+            <p>Bộ công cụ được thiết kế cho công việc vận hành nhiều tài khoản mỗi ngày: đồng bộ đa profile, theo dõi chất lượng IP và kiểm soát từng thao tác.</p>
           </div>
 
           <div class="showcase-row">
             <div class="showcase-copy" data-reveal>
-              <span class="eyebrow">Vân tay trình duyệt</span>
-              <h3>Mỗi profile một dấu vân tay riêng, nhất quán</h3>
+              <span class="eyebrow">Synchronizer native</span>
+              <h3>Đồng bộ cả cửa sổ: chuột, bàn phím, cuộn và con trỏ ảo</h3>
               <p>
-                Cấu hình thủ công từng thông số hoặc bấm “Ngẫu nhiên hoá” để tạo nhanh một bộ vân
-                tay hợp lệ. Mọi tab mới đều nhận cấu hình trước khi trang bắt đầu chạy script.
+                Chọn nhiều profile đang mở, bấm <strong>Đồng bộ thao tác</strong> — Skylogin tự xếp cửa sổ và lặp lại
+                mọi thao tác từ profile đầu tiên sang các profile còn lại ngay trong nhân Chromium: click, kéo,
+                hover, cuộn đúng khoảng cách, gõ tiếng Việt và cả thanh địa chỉ.
               </p>
               <ul class="check-list">
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>OS, User-Agent, platform, ngôn ngữ, múi giờ</li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Màn hình, color depth, pixel ratio, CPU, RAM</li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>WebGL vendor/renderer và nhiễu canvas, audio, WebGL</li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>WebRTC (tắt, theo proxy, thật) và Do Not Track</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Con trỏ ảo hiển thị đồng bộ trên từng cửa sổ đích</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Console: tự xếp cửa sổ, gửi văn bản, đồng bộ URL</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Chuột, kéo-thả, wheel, phím tắt và gõ tiếng Việt realtime</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Tự đóng/căn cửa sổ và hiển thị số profile trên taskbar</li>
               </ul>
             </div>
             <div class="showcase-visual" data-reveal style="--delay: 100ms">
-              <div class="panel mock-fingerprint" role="img" aria-label="Mô phỏng biểu mẫu chỉnh sửa vân tay trình duyệt của một profile">
+              <div class="panel sync-mock" role="img" aria-label="Mô phỏng trang Đồng bộ thao tác với nhiều cửa sổ profile, console và con trỏ ảo">
+                <div class="panel-head">
+                  <strong>Đồng bộ thao tác</strong>
+                  <span class="sync-status"><i class="sync-dot"></i>Đang đồng bộ tới 3 profile · 128 thao tác</span>
+                </div>
+                <div class="sync-body">
+                  <div class="sync-windows">
+                    <div class="sync-win active"><div class="sync-win-top"><i></i>Profile 01 · Master</div><div class="sync-url"></div><div class="sync-lines"><span></span><span></span><span></span></div></div>
+                    <div class="sync-win"><div class="sync-win-top"><i></i>Profile 02 · Đích</div><div class="sync-url"></div><div class="sync-lines"><span></span><span></span><span></span></div></div>
+                    <div class="sync-win"><div class="sync-win-top"><i></i>Profile 03 · Đích</div><div class="sync-url"></div><div class="sync-lines"><span></span><span></span><span></span></div></div>
+                    <div class="sync-win"><div class="sync-win-top"><i></i>Profile 04 · Đích</div><div class="sync-url"></div><div class="sync-lines"><span></span><span></span><span></span></div></div>
+                    <svg class="sync-cursor" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 8-6 2-2 6L5 3z"/></svg>
+                  </div>
+                  <div class="sync-console">
+                    <h4>Console</h4>
+                    <div class="sync-tab"><span class="active">Cửa sổ</span><span>Văn bản</span><span>Tab</span></div>
+                    <div class="sync-target"><span>Profile 02</span><b>Đang đồng bộ · 42</b></div>
+                    <div class="sync-target"><span>Profile 03</span><b>Đang đồng bộ · 42</b></div>
+                    <div class="sync-target"><span>Profile 04</span><b>Đang đồng bộ · 44</b></div>
+                    <div class="sync-target"><span>Bố cục cửa sổ</span><b>Tự động</b></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="showcase-row reverse">
+            <div class="showcase-copy" data-reveal>
+              <span class="eyebrow">Fingerprint &amp; thiết bị</span>
+              <h3>Mỗi profile là một thiết bị thật, không phải chuỗi số ngẫu nhiên</h3>
+              <p>
+                Chọn thiết bị mẫu Dell, Lenovo, MacBook M2/M3, iMac, PC RTX, Pixel, Samsung, Xiaomi hoặc Redmi.
+                Skylogin đồng bộ UA, màn hình, DPR, CPU/RAM, GPU, fonts, voices, số camera/mic và dấu touch;
+                profile Android chạy chế độ mobile giả lập với touch emulation.
+              </p>
+              <ul class="check-list">
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>15+ preset thiết bị thật cho 4 hệ điều hành</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Fonts, speech voices, media devices, WebGPU, Client Hints</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>WebRTC (tắt / theo proxy / thật) và geolocation theo proxy</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Tự đồng bộ version Chrome khi browser cập nhật</li>
+              </ul>
+            </div>
+            <div class="showcase-visual" data-reveal style="--delay: 100ms">
+              <div class="panel mock-fingerprint" role="img" aria-label="Mô phỏng biểu mẫu chọn thiết bị mẫu và cấu hình fingerprint">
                 <div class="panel-head">
                   <strong>Chỉnh sửa profile</strong>
                   <div class="tabs"><span>Thông tin &amp; Proxy</span><span class="active">Fingerprint</span></div>
                 </div>
                 <div class="field-grid">
-                  <div class="field"><span>Hệ điều hành</span><b>Windows 11</b></div>
+                  <div class="field"><span>Thiết bị mẫu</span><b>Google Pixel 8 · Android 14</b></div>
                   <div class="field"><span>Múi giờ</span><b>Asia/Ho_Chi_Minh</b></div>
-                  <div class="field"><span>Màn hình</span><b>1920 × 1080</b></div>
-                  <div class="field"><span>Ngôn ngữ</span><b>vi-VN</b></div>
-                  <div class="field field-wide"><span>WebGL renderer</span><b>ANGLE (Intel UHD Graphics 630)</b></div>
+                  <div class="field"><span>Màn hình</span><b>412 × 915 · 2.625x</b></div>
+                  <div class="field"><span>WebGPU</span><b>ARM · Valhall (Mali-G715)</b></div>
+                  <div class="field"><span>Fonts</span><b>Roboto, Noto Sans…</b></div>
+                  <div class="field"><span>Voices</span><b>Google Tiếng Việt, en-US</b></div>
                 </div>
                 <div class="toggle-list">
-                  <div class="toggle-row"><span>Nhiễu Canvas</span><i class="switch on" aria-hidden="true"></i></div>
-                  <div class="toggle-row"><span>Nhiễu Audio</span><i class="switch on" aria-hidden="true"></i></div>
-                  <div class="toggle-row"><span>WebRTC theo proxy</span><i class="switch on" aria-hidden="true"></i></div>
+                  <div class="toggle-row"><span>Media devices</span><i class="switch on" aria-hidden="true"></i></div>
+                  <div class="toggle-row"><span>Nhiễu Canvas / Audio / WebGL</span><i class="switch on" aria-hidden="true"></i></div>
+                  <div class="toggle-row"><span>Đồng bộ version Chrome</span><i class="switch on" aria-hidden="true"></i></div>
                 </div>
                 <div class="panel-foot">
                   <span class="seed">Seed <b>4821</b></span>
@@ -493,59 +553,59 @@
             </div>
           </div>
 
-          <div class="showcase-row reverse">
+          <div class="showcase-row">
             <div class="showcase-copy" data-reveal>
-              <span class="eyebrow">Proxy &amp; IP</span>
-              <h3>Quản lý proxy tập trung, kiểm tra IP tức thì</h3>
+              <span class="eyebrow">Proxy &amp; IP quality</span>
+              <h3>Quản lý proxy tập trung, kiểm tra rủi ro trước khi mở</h3>
               <p>
-                Lưu toàn bộ proxy trong một bảng, gắn cho profile chỉ bằng vài cú nhấp. Skylogin
-                dùng relay nội bộ để hỗ trợ proxy có xác thực và SOCKS5 mượt mà.
+                Lưu proxy HTTP/HTTPS/SOCKS5/SOCKS4, gán cho cả nhóm profile hoặc chia đều tự động.
+                Kiểm tra IP, quốc gia, ISP, độ trễ và điểm rủi ro; đổi IP chỉ với một nút nếu proxy có rotate link.
               </p>
               <ul class="check-list">
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Kiểm tra IP, quốc gia, thành phố, ISP, độ trễ</li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Nhập danh sách proxy hàng loạt</li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Kết nối kho proxy để đồng bộ proxy có sẵn</li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Hiển thị kết quả kiểm tra gần nhất trên từng dòng</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Điểm rủi ro &amp; cờ Proxy/VPN/Tor/Hosting (nguồn free hoặc ProxyCheck/IPQS)</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Gán proxy hàng loạt, chia round-robin, nhóm proxy màu</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Đổi IP 1 click, thống kê traffic theo proxy</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Cảnh báo hoặc chặn mở profile khi proxy chưa check/lỗi/rủi ro cao</li>
               </ul>
             </div>
             <div class="showcase-visual" data-reveal style="--delay: 100ms">
-              <div class="panel mock-proxies" role="img" aria-label="Mô phỏng danh sách proxy với giao thức, quốc gia, độ trễ và trạng thái hoạt động">
+              <div class="panel mock-proxies" role="img" aria-label="Mô phỏng danh sách proxy với điểm rủi ro, traffic và nút đổi IP">
                 <div class="panel-head">
                   <strong>Proxies</strong>
                   <span class="mini-btn">+ Thêm proxy</span>
                 </div>
                 <div class="proxy-row proxy-head">
-                  <span>Tên</span><span>Giao thức</span><span>Vị trí</span><span>Độ trễ</span><span>Trạng thái</span>
+                  <span>Tên</span><span>Giao thức</span><span>Chất lượng</span><span>Traffic</span><span>Trạng thái</span>
                 </div>
                 <div class="proxy-row">
-                  <strong>VN – Hà Nội 01</strong><span class="badge">HTTP</span><span>VN · Hà Nội</span><span>24 ms</span><span class="ok"><i></i>Hoạt động</span>
+                  <strong>VN – Hà Nội 01</strong><span class="badge">SOCKS5</span><span>Risk 12 · VN</span><span>1.2 GB</span><span class="ok"><i></i>Hoạt động</span>
                 </div>
                 <div class="proxy-row">
-                  <strong>US – Texas 02</strong><span class="badge">SOCKS5</span><span>US · Dallas</span><span>118 ms</span><span class="ok"><i></i>Hoạt động</span>
+                  <strong>US – Texas 02</strong><span class="badge">HTTP</span><span>Risk 28 · US</span><span>840 MB</span><span class="ok"><i></i>Hoạt động</span>
                 </div>
                 <div class="proxy-row">
-                  <strong>DE – Frankfurt 03</strong><span class="badge">HTTPS</span><span>DE · Frankfurt</span><span>86 ms</span><span class="ok"><i></i>Hoạt động</span>
+                  <strong>DE – Frankfurt 03</strong><span class="badge">SOCKS4</span><span>Risk 74 · Hosting</span><span>320 MB</span><span class="warn"><i></i>Cảnh báo</span>
                 </div>
                 <div class="proxy-row">
-                  <strong>SG – Singapore 04</strong><span class="badge">SOCKS5</span><span>SG · Singapore</span><span>42 ms</span><span class="warn"><i></i>Chậm</span>
+                  <strong>SG – Mobile 04</strong><span class="badge">HTTPS</span><span>Mobile · Rotate</span><span>2.6 GB</span><span class="ok"><i></i>Hoạt động</span>
                 </div>
               </div>
             </div>
           </div>
 
-          <div class="showcase-row">
+          <div class="showcase-row reverse">
             <div class="showcase-copy" data-reveal>
               <span class="eyebrow">Tự động hoá &amp; kiểm tra</span>
-              <h3>Chạy kịch bản theo lịch, kiểm tra trước khi mở</h3>
+              <h3>Kịch bản 56 hành động, chạy theo lịch và kiểm tra trước khi mở</h3>
               <p>
-                Xây kịch bản thao tác cho từng profile và hẹn giờ chạy tự động. Trước khi đưa tài
-                khoản vào sử dụng, chạy kiểm tra vân tay để chắc chắn mọi thứ nhất quán.
+                Dựng kịch bản kéo-thả hoặc ghi lại thao tác; chọn profile có bộ lọc nhóm/trạng thái/nhãn,
+                chạy song song có giới hạn đồng thời. Trước khi đưa tài khoản vào sử dụng, chạy audit vân tay để chắc chắn mọi thứ nhất quán.
               </p>
               <ul class="check-list">
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Mở URL, nhấp chuột, nhập dữ liệu, chọn option, nhấn phím</li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Chờ thời gian, chờ phần tử, cuộn trang</li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Lịch chạy linh hoạt cho từng profile</li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Báo cáo kiểm tra theo nhóm: Đạt, Cảnh báo, Lỗi</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>56 hành động, biến, điều kiện, vòng lặp, ghi/chọn phần tử</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Lịch chạy, chạy nền, thông báo webhook, lịch sử log</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Bộ lọc profile theo nhóm, trạng thái, nhãn khi chọn áp dụng</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Audit vân tay nội bộ + trang ngoài, báo cáo Đạt / Cảnh báo / Lỗi</li>
               </ul>
             </div>
             <div class="showcase-visual" data-reveal style="--delay: 100ms">
@@ -556,7 +616,7 @@
                 </div>
                 <div class="steps">
                   <div class="step"><span class="step-index">1</span><span class="step-body"><b>Mở URL</b><small>https://example.com/login</small></span></div>
-                  <div class="step"><span class="step-index">2</span><span class="step-body"><b>Nhập dữ liệu</b><small>#email ← tài khoản</small></span></div>
+                  <div class="step"><span class="step-index">2</span><span class="step-body"><b>Nhập dữ liệu</b><small>#email ← biến tài khoản</small></span></div>
                   <div class="step"><span class="step-index">3</span><span class="step-body"><b>Nhấp chuột</b><small>button[type="submit"]</small></span></div>
                   <div class="step"><span class="step-index">4</span><span class="step-body"><b>Chờ phần tử</b><small>.dashboard</small></span></div>
                 </div>
@@ -610,68 +670,25 @@
         </div>
       </section>
 
-      <section class="section download" id="download" aria-labelledby="download-title">
+      <section class="section" id="use-cases" aria-labelledby="usecases-title" style="padding-top: 24px">
         <div class="container">
-          <div class="download-card" data-reveal>
-            <div class="download-copy">
-              <span class="eyebrow">Tải về</span>
-              <h2 id="download-title">Sẵn sàng chạy Skylogin trên Windows?</h2>
-              <p>
-                Tải bản mới nhất, cài đặt như một ứng dụng desktop thông thường và bắt đầu tạo
-                những hồ sơ trình duyệt độc lập đầu tiên của bạn.
-              </p>
-              <ul class="req-list">
-                <li>
-                  <svg class="icon" aria-hidden="true"><use href="#i-windows" /></svg>
-                  Windows 10/11 64-bit (WebView2)
-                </li>
-                <li>
-                  <svg class="icon" aria-hidden="true"><use href="#i-monitor" /></svg>
-                  Bộ cài NSIS (.exe) hoặc MSI
-                </li>
-                <li>
-                  <svg class="icon" aria-hidden="true"><use href="#i-refresh" /></svg>
-                  Tự động cập nhật qua Tauri Updater
-                </li>
-              </ul>
-            </div>
-            <div class="download-box">
-              <div class="download-version">
-                <span class="pill pill-stable"><span class="pulse-dot"></span> Bản mới nhất · v0.1.2</span>
-                <span class="release-date">Phát hành 17/12/2026</span>
-              </div>
-              <a
-                class="btn btn-primary btn-lg btn-block"
-                href="https://github.com/sonlv10/skylogin-releases/releases/download/v0.1.2/Skylogin_0.1.2_x64-setup.exe"
-              >
-                <svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>
-                Tải bản cài đặt (.exe)
-              </a>
-              <a
-                class="btn btn-ghost btn-block"
-                href="https://github.com/sonlv10/skylogin-releases/releases/download/v0.1.2/Skylogin_0.1.2_x64_en-US.msi"
-              >
-                <svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>
-                Tải gói MSI (.msi)
-              </a>
-              <a
-                class="text-link"
-                href="https://github.com/sonlv10/skylogin-releases/releases/latest"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <svg class="icon" aria-hidden="true"><use href="#i-github" /></svg>
-                Xem tất cả bản phát hành trên GitHub
-                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-external" /></svg>
-              </a>
-              <p class="download-note">
-                Lần đầu sử dụng, Skylogin có thể tải Skylogin Browser riêng từ GitHub Releases.
-                Cần kết nối mạng để tải trình duyệt và kiểm tra proxy.
-              </p>
-            </div>
+          <div class="section-head" data-reveal>
+            <span class="eyebrow">Dành cho ai</span>
+            <h2 id="usecases-title">Phù hợp cho mọi đội nhóm nuôi tài khoản</h2>
+            <p>Từ cá nhân làm MMO, agency quản lý nhiều khách hàng đến đội ngũ automation và thương mại điện tử.</p>
+          </div>
+          <div class="usecase-grid">
+            <article class="usecase-card" data-reveal><span class="uc-icon"><svg class="icon" aria-hidden="true"><use href="#i-zap" /></svg></span><h3>MMO &amp; Affiliate</h3><p>Nuôi, warm-up và vận hành nhiều tài khoản quảng cáo, social song song bằng kịch bản và đồng bộ thao tác.</p></article>
+            <article class="usecase-card" data-reveal style="--delay: 60ms"><span class="uc-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers" /></svg></span><h3>Agency &amp; marketing</h3><p>Tách biệt tài khoản từng khách hàng theo nhóm, nhãn, trạng thái; mở nhanh và kiểm tra vân tay trước khi thao tác.</p></article>
+            <article class="usecase-card" data-reveal style="--delay: 120ms"><span class="uc-icon"><svg class="icon" aria-hidden="true"><use href="#i-globe" /></svg></span><h3>E-commerce &amp; đa sàn</h3><p>Quản lý nhiều shop trên cùng sàn với proxy riêng theo quốc gia, theo dõi chất lượng IP và traffic từng proxy.</p></article>
+            <article class="usecase-card" data-reveal style="--delay: 180ms"><span class="uc-icon"><svg class="icon" aria-hidden="true"><use href="#i-code" /></svg></span><h3>Automation &amp; QA</h3><p>Ghi thao tác thành kịch bản, chạy theo lịch trên nhiều profile, đồng bộ cửa sổ để kiểm thử luồng thủ công nhanh hơn.</p></article>
           </div>
         </div>
       </section>
+
+      
+
+      
 
       <section class="section faq" id="faq" aria-labelledby="faq-title">
         <div class="container faq-container">
@@ -743,6 +760,120 @@
                 </p>
               </div>
             </details>
+            <details>
+              <summary>
+                <span>Đồng bộ thao tác hoạt động thế nào?</span>
+                <svg class="icon faq-chevron" aria-hidden="true"><use href="#i-chevron" /></svg>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Bạn chọn nhiều profile đang mở (hoặc tick nhiều profile trong trang danh sách và bấm Đồng bộ thao tác).
+                  Skylogin tự xếp cửa sổ rồi lặp lại thao tác chuột, bàn phím, cuộn và thanh địa chỉ từ profile nguồn sang
+                  các profile đích ngay trong nhân Skylogin Browser, kèm con trỏ ảo để bạn theo dõi.
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span>Fingerprint có hỗ trợ thiết bị Android không?</span>
+                <svg class="icon faq-chevron" aria-hidden="true"><use href="#i-chevron" /></svg>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Có. Skylogin có preset Android (Pixel, Samsung, Xiaomi, Redmi) với UA, màn hình, DPR, GPU, fonts,
+                  voices, media devices và touch emulation. Đây là giả lập mobile trong Skylogin Browser trên desktop,
+                  không phải thiết bị Android thật.
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span>Proxy có kiểm tra chất lượng IP và đổi IP không?</span>
+                <svg class="icon faq-chevron" aria-hidden="true"><use href="#i-chevron" /></svg>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Có. Skylogin hỗ trợ HTTP, HTTPS, SOCKS5, SOCKS4; kiểm tra IP, quốc gia, độ trễ, điểm rủi ro/spam
+                  từ nguồn miễn phí hoặc API key (ProxyCheck.io/IPQualityScore), đếm traffic và đổi IP bằng rotate link
+                  nếu nhà cung cấp hỗ trợ.
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span>Skylogin có mất phí không?</span>
+                <svg class="icon faq-chevron" aria-hidden="true"><use href="#i-chevron" /></svg>
+              </summary>
+              <div class="faq-answer">
+                <p>Không. Ở thời điểm hiện tại, toàn bộ tính năng hiện có của Skylogin được sử dụng miễn phí, không cần thanh toán, không yêu cầu thẻ hay gia hạn.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section download" id="download" aria-labelledby="download-title">
+        <div class="container">
+<div class="free-strip" id="free" data-reveal>
+            <div class="free-strip-head">
+              <span class="eyebrow">Miễn phí sử dụng</span>
+              <strong>Sử dụng Skylogin miễn phí — không cần thanh toán</strong>
+              <p>Toàn bộ tính năng hiện có đang được cung cấp miễn phí cho người dùng Windows. Không cần thẻ, không cần thanh toán hay gia hạn.</p>
+            </div>
+            <div class="free-chips">
+              <span>Đầy đủ tính năng hiện có</span>
+              <span>Không cần thanh toán</span>
+              <span>Dữ liệu lưu trên máy bạn</span>
+            </div>
+            <p class="free-note">Các tính năng hiện có đang được cung cấp miễn phí.</p>
+          </div>
+                    <div class="download-card" data-reveal>
+            <div class="download-copy">
+              <span class="eyebrow">Tải về</span>
+              <h2 id="download-title">Sẵn sàng chạy Skylogin trên Windows?</h2>
+              <p>
+                Tải Skylogin, cài đặt như một ứng dụng desktop thông thường và bắt đầu tạo
+                những hồ sơ trình duyệt độc lập đầu tiên của bạn.
+              </p>
+              <ul class="req-list">
+                <li>
+                  <svg class="icon" aria-hidden="true"><use href="#i-windows" /></svg>
+                  Windows 10/11 64-bit (WebView2)
+                </li>
+                <li>
+                  <svg class="icon" aria-hidden="true"><use href="#i-monitor" /></svg>
+                  Bộ cài NSIS (.exe) hoặc MSI
+                </li>
+                <li>
+                  <svg class="icon" aria-hidden="true"><use href="#i-refresh" /></svg>
+                  Tự động cập nhật qua Tauri Updater
+                </li>
+              </ul>
+            </div>
+            <div class="download-box">
+              <div class="download-version">
+                <span class="pill pill-stable"><span class="pulse-dot"></span> Miễn phí sử dụng</span>
+                <span class="release-date">Dành cho Windows 10/11 64-bit</span>
+              </div>
+              <a
+                class="btn btn-primary btn-lg btn-block"
+                href="https://github.com/sonlv10/skylogin-releases/releases/download/v0.1.7/Skylogin_0.1.7_x64-setup.exe"
+              >
+                <svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>
+                Tải bản cài đặt (.exe)
+              </a>
+              <a
+                class="btn btn-ghost btn-block"
+                href="https://github.com/sonlv10/skylogin-releases/releases/download/v0.1.7/Skylogin_0.1.7_x64_en-US.msi"
+              >
+                <svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>
+                Tải bản MSI (.msi)
+              </a>
+              <p class="download-note">
+                Lần đầu sử dụng, Skylogin tự tải Skylogin Browser native (ưu tiên bản Skylogin, dự phòng Chromium).
+                Cần kết nối mạng để tải trình duyệt và kiểm tra proxy.
+              </p>
+            </div>
           </div>
         </div>
       </section>
@@ -759,20 +890,15 @@
         </div>
         <nav class="footer-nav" aria-label="Liên kết chân trang">
           <a href="#features">Tính năng</a>
-          <a href="#showcase">Giao diện</a>
+          <a href="#showcase">Khám phá</a>
+          <a href="#use-cases">Dành cho ai</a>
+          <a href="#free">Miễn phí</a>
           <a href="#download">Tải về</a>
           <a href="#faq">Câu hỏi</a>
-          <a
-            href="https://github.com/sonlv10/skylogin-releases/releases/latest"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            GitHub Releases
-          </a>
         </nav>
       </div>
       <div class="container footer-bottom">
-        <span>© <span id="year">2026</span> Skylogin. Phiên bản 0.1.2.</span>
+        <span>© <span id="year">2026</span> Skylogin.</span>
         <span>Dành cho Windows 10/11 64-bit.</span>
       </div>
     </footer>
