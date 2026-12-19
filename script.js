@@ -56,10 +56,66 @@
     });
 
     window.addEventListener("resize", function () {
-      if (window.innerWidth > 900) {
+      if (window.innerWidth > 1024 && toggle.getAttribute("aria-expanded") === "true") {
+        var focusInside = mobileNav.contains(document.activeElement);
         setMenu(false);
+        if (focusInside) toggle.focus();
       }
     });
+  }
+
+  /* Active section highlight (scrollspy) */
+  var spyLinks = document.querySelectorAll('.desktop-nav a[href^="#"], .mobile-nav a[href^="#"]:not(.btn)');
+  var spyMap = {};
+
+  spyLinks.forEach(function (link) {
+    var id = link.getAttribute("href").slice(1);
+    if (!document.getElementById(id)) return;
+    if (!spyMap[id]) spyMap[id] = [];
+    spyMap[id].push(link);
+  });
+
+  var spyIds = Object.keys(spyMap);
+
+  if (spyIds.length) {
+    var spySections = spyIds.map(function (id) {
+      return document.getElementById(id);
+    });
+    var header = document.getElementById("site-header");
+
+    var setActiveSection = function (activeId) {
+      spyIds.forEach(function (id) {
+        spyMap[id].forEach(function (link) {
+          if (id === activeId) {
+            link.setAttribute("aria-current", "location");
+          } else {
+            link.removeAttribute("aria-current");
+          }
+        });
+      });
+    };
+
+    var updateSpy = function () {
+      var offset = (header ? header.offsetHeight : 68) + 32;
+      var pos = window.scrollY + offset;
+      var activeId = null;
+
+      spySections.forEach(function (section) {
+        if (section.getBoundingClientRect().top + window.scrollY <= pos) {
+          activeId = section.id;
+        }
+      });
+
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+        activeId = spySections[spySections.length - 1].id;
+      }
+
+      setActiveSection(activeId);
+    };
+
+    updateSpy();
+    window.addEventListener("scroll", updateSpy, { passive: true });
+    window.addEventListener("resize", updateSpy);
   }
 
   /* Scroll reveal */
@@ -99,6 +155,19 @@
       });
     });
   });
+
+  /* FAQ deep-link: open the targeted answer */
+  var openFaqFromHash = function () {
+    var hash = window.location.hash;
+    if (!hash || hash === "#") return;
+    var target = document.getElementById(hash.slice(1));
+    if (target && target.tagName === "DETAILS" && !target.open) {
+      target.open = true;
+    }
+  };
+
+  window.addEventListener("hashchange", openFaqFromHash);
+  openFaqFromHash();
 
   /* Footer year */
   var year = document.getElementById("year");
