@@ -2502,6 +2502,65 @@ a, button, summary { touch-action: manipulation; }
   .pillars { grid-template-columns: 1fr; }
 }
 
+.chat-fab {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 95;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 56px;
+  padding: 0 18px;
+  border-radius: 999px;
+  background: var(--gradient);
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  box-shadow:
+    0 18px 36px -14px rgba(37, 99, 235, 0.7),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    filter 0.2s ease;
+}
+
+.chat-fab:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.04);
+  box-shadow:
+    0 22px 42px -14px rgba(37, 99, 235, 0.8),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.chat-fab .icon {
+  width: 22px;
+  height: 22px;
+}
+
+.chat-fab-label {
+  white-space: nowrap;
+}
+
+@media (max-width: 620px) {
+  .chat-fab {
+    right: 14px;
+    bottom: 14px;
+    width: 54px;
+    height: 54px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .chat-fab-label {
+    display: none;
+  }
+}
+
 @media (forced-colors: active) {
   .gradient-text,
   .step-num {
