@@ -2208,6 +2208,24 @@ a, button, summary { touch-action: manipulation; }
   overscroll-behavior: contain;
 }
 
+.tutorial-heading { margin-top: clamp(36px, 6vw, 72px); }
+.demo-frame {
+  max-width: 1040px;
+  margin: 0 auto;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface-solid);
+  box-shadow: var(--shadow-soft);
+}
+.demo-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #eef5ff;
+}
+
 .pillars-section { padding: 4px 0 14px; }
 .pillars {
   display: grid;
@@ -2492,6 +2510,7 @@ a, button, summary { touch-action: manipulation; }
   .mock-scenarios .scenario-grid { grid-template-columns: 1fr; }
   .store-row { grid-template-columns: 1fr auto; }
   .store-row small { display: none; }
+  .demo-frame { border-radius: 16px; }
 }
 
 @media (max-width: 560px) {

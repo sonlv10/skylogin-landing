@@ -143,6 +143,32 @@
     }
   }
 
+  /* Demo video: play in view, pause offscreen, respect reduced motion */
+  var demoVideo = document.querySelector(".demo-video");
+  if (demoVideo) {
+    if (reduceMotion.matches) {
+      demoVideo.removeAttribute("autoplay");
+      demoVideo.pause();
+    } else if ("IntersectionObserver" in window) {
+      var demoObserver = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              var playPromise = demoVideo.play();
+              if (playPromise && playPromise.catch) {
+                playPromise.catch(function () {});
+              }
+            } else {
+              demoVideo.pause();
+            }
+          });
+        },
+        { threshold: 0.25 },
+      );
+      demoObserver.observe(demoVideo);
+    }
+  }
+
   /* FAQ: keep one answer open at a time */
   var faqItems = document.querySelectorAll(".faq-list details");
   faqItems.forEach(function (item) {
